@@ -1,0 +1,12 @@
+{
+  "name": "pcc-hackathon",
+  "version": "1.0.0",
+  "description": "Pied Piper Compression for LandGuard - Hackathon Edition",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["compression", "encryption", "pcc"],
+  "author": "LandGuard Team",
+  "license": "MIT"
+}
